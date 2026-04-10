@@ -1,0 +1,16 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - npm install
+  build:
+    commanads:
+      - npm run build 
+
+
+artifacts:
+  files:
+    - '**/*'
+  base-dirstory:build
+  
